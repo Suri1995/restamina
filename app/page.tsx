@@ -29,7 +29,7 @@ export default function Home() {
   return (
     <>
       <Chrome />
-      <Nav />
+      <Nav showTools />
       <Hero />
       <Marquee />
       <Methods />
