@@ -34,13 +34,9 @@ export default function PageFX() {
     const hide = setTimeout(() => $("#pre")?.classList.add("hide"), 1300);
     off.push(() => { cancelAnimationFrame(raf); clearTimeout(hide); });
 
-    // Split headline / section titles into animated words
-    const h1 = $(".hero h1");
-    if (h1 && !h1.dataset.split) {
-      h1.dataset.split = "1";
-      h1.innerHTML = (h1.textContent || "").split(" ")
-        .map((w, i) => `<span class="wd${w === "intention." ? " it" : ""}" style="animation-delay:${i * 0.14 + 1.1}s">${w}</span>`).join(" ");
-    }
+    // Keep authored hero markup intact so emphasis and line breaks remain semantic.
+    const heroTitle = $(".hero h1");
+    if (heroTitle) heroTitle.classList.add("hero-title-enter");
     $$("h2").forEach((h) => {
       if (h.dataset.split) return;
       h.dataset.split = "1";
