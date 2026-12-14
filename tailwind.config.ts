@@ -4,8 +4,8 @@ const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
-      colors: { deep: "#10241c", deep2: "#183629", sage: "#b9cdb0", gold: "#e9b24c", forest: "#2f6a4c" },
-      fontFamily: { display: ["Fraunces", "Georgia", "serif"], sans: ["Manrope", "system-ui", "sans-serif"] },
+      colors: { background: "#f2f4ed", foreground: "#17342d", muted: "#687a72", deep: "#123b32", deep2: "#1b5144", sage: "#a9c8b8", gold: "#c8ee73", forest: "#1b5144" },
+      fontFamily: { display: ["DM Serif Display", "Georgia", "serif"], sans: ["DM Sans", "system-ui", "sans-serif"] },
     },
   },
   plugins: [],

@@ -3,15 +3,15 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ember & Leaf – Intermittent fasting, eaten well",
-  description: "A calm, evidence-aware guide to intermittent fasting methods and healthy eating.",
+  title: "Restamina — Find your rhythm",
+  description: "A thoughtful, evidence-aware guide to everyday wellbeing, flexible fasting rhythms, and nourishing food.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" className="bg-background">
+      <body className="font-sans">{children}</body>
     </html>
   );
 }
